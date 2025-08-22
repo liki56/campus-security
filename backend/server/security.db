@@ -1,0 +1,14 @@
+-- Scans table
+CREATE TABLE scans (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  result TEXT NOT NULL,
+  time TEXT NOT NULL
+);
+
+-- Penalties table
+CREATE TABLE penalties (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  count INTEGER DEFAULT 1
+);

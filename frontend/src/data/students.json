@@ -1,0 +1,5 @@
+[
+  { "name": "Rahul Sharma", "roll": "123", "college": "YourCollegeName", "blacklisted": false, "penalties": 0 },
+  { "name": "Ajay Kumar", "roll": "124", "college": "OtherCollege", "blacklisted": false, "penalties": 0 },
+  { "name": "Ravi Teja", "roll": "125", "college": "YourCollegeName", "blacklisted": true, "penalties": 0 }
+]

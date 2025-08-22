@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* global resets */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: theme("colors.gray.50");
+  color: theme("colors.slate.800");
+}
+
+/* custom card helper */
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-md;
+  }
+}
+
+/* thin scrollbar (optional) */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 8px;
+}

@@ -1,0 +1,48 @@
+{
+  "name": "campus_security",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-tabs": "^1.1.13",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@vitejs/plugin-react": "^5.0.1",
+    "base": "^3.0.0",
+    "clsx": "^2.1.1",
+    "cn": "^0.1.1",
+    "components": "^0.1.0",
+    "dayjs": "^1.11.13",
+    "face-api.js": "^0.22.2",
+    "lib": "^5.1.0",
+    "next": "^15.4.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.8.1",
+    "react-webcam": "^7.2.0",
+    "sqlite": "^5.1.1",
+    "tailwind-merge": "^3.3.1",
+    "tesseract.js": "^6.0.1",
+    "utils": "^0.3.1",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.10",
+    "@tailwindcss/postcss": "^4.1.12",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@types/react-router-dom": "^5.3.3",
+    "@vitejs/plugin-react-swc": "^3.6.0",
+    "autoprefixer": "^10.4.21",
+    "lucide-react": "^0.453.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.12",
+    "typescript": "^5.9.2",
+    "vite": "^5.4.0"
+  }
+}
